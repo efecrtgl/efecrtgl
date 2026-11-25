@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="t d">
+  <title id="t">efecrtgl</title>
+  <desc id="d">Efe, independent software developer in Istanbul. Builds whole systems: API, interface, desktop and the operations around them.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/><stop offset="1" stop-color="#151b28"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8aa4ff"/><stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.16"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7d8aa3">
+    <text x="64" y="76">~/efecrtgl <tspan fill="#5eead4">$</tspan> whoami</text>
+  </g>
+  <text x="64" y="156" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-1.5" fill="#f2f5fa">Efe <tspan fill="url(#ac)">Ç.</tspan></text>
+  <text x="66" y="198" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#c3cbdb">Independent developer, İstanbul.</text>
+  <text x="66" y="234" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b96ab">I build whole systems: the API, the interface, the desktop client,</text>
+  <text x="66" y="262" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b96ab">and the audit that says what still doesn't work.</text>
+
+  <!-- layered-system motif -->
+  <g transform="translate(830 70)">
+    <g stroke="url(#ac)" stroke-width="1.5" fill="#0d1320" fill-opacity="0.85">
+      <rect x="0" y="150" width="270" height="62" rx="12" stroke-opacity="0.45"/>
+      <rect x="28" y="84" width="270" height="62" rx="12" stroke-opacity="0.7"/>
+      <rect x="56" y="18" width="270" height="62" rx="12"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+      <text x="84" y="44" fill="#e6ebf5">web · React</text><text x="84" y="64" fill="#7d8aa3" font-size="12.5">interface &amp; themes</text>
+      <text x="56" y="110" fill="#e6ebf5">api · Node, Rust</text><text x="56" y="130" fill="#7d8aa3" font-size="12.5">contracts, sync, bots</text>
+      <text x="28" y="176" fill="#e6ebf5">ops · docs</text><text x="28" y="196" fill="#7d8aa3" font-size="12.5">audits, backups, limits</text>
+    </g>
+    <circle cx="326" cy="49" r="5" fill="#5eead4"/>
+  </g>
+  <rect x="64" y="296" width="72" height="3" rx="1.5" fill="url(#ac)"/>
+</svg>
