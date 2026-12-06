@@ -103,7 +103,13 @@ I'm a self-directed developer who builds **backends, web interfaces, desktop pro
 
   <br/><br/>
 
-  [![GitHub](https://img.shields.io/badge/GitHub-efecrtgl-181717?style=for-the-badge&logo=github)](https://github.com/efecrtgl)
+  <a href="https://github.com/efecrtgl"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/efe-%C3%A7%C3%B6rto%C4%9Flu-a10a56407/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.youtube.com/@efecrtgl"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://open.spotify.com/user/31tk7lf4rklwu4jnclred75uagty?si=36045708e1ad427e"><img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify"/></a>
+  <br/>
+  <a href="https://kateshi.net"><img src="https://img.shields.io/badge/kateshi.net-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kateshi.net"/></a>
+  <a href="https://kaistudio.com.tr"><img src="https://img.shields.io/badge/kaistudio.com.tr-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kaistudio.com.tr"/></a>
 
 </div>
 
