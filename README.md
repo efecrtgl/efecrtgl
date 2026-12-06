@@ -22,49 +22,58 @@ I'm a self-directed developer who builds **backends, web interfaces, desktop pro
 
 **Languages**
 
-<img src="https://techstack-generator.vercel.app/js-icon.svg" width="50" title="JavaScript" alt="JavaScript"/>&nbsp;
-<img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="50" title="SQL" alt="SQL"/>&nbsp;
-<img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="50" title="C# (learning)" alt="C#"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=rust" width="42" title="Rust" alt="Rust"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=html" width="42" title="HTML" alt="HTML"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=css" width="42" title="CSS" alt="CSS"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=lua" width="42" title="Lua" alt="Lua"/>
+<img src="https://skillicons.dev/icons?i=js,rust,html,css,lua,cs&theme=dark" alt="Languages"/>
+<br/>
+<sub>JavaScript · Rust · HTML · CSS · Lua · C# (learning)</sub>
+<br/><br/>
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs" width="42" title="Node.js" alt="Node.js"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=express" width="42" title="Express" alt="Express"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=discord" width="42" title="discord.js" alt="discord.js"/>&nbsp;
+<img src="https://skillicons.dev/icons?i=nodejs,express,discord&theme=dark" alt="Backend"/>
+&nbsp;
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+<br/>
+<sub>Node.js · Express · discord.js · Socket.IO · Zod</sub>
+<br/><br/>
 
 **Frontend**
 
-<img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" title="React" alt="React"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=vite" width="42" title="Vite" alt="Vite"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=tailwind" width="42" title="Tailwind CSS" alt="Tailwind CSS"/>&nbsp;
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" alt="Frontend"/>
+&nbsp;
 ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logoColor=white)
 ![i18next](https://img.shields.io/badge/i18next-26A69A?style=for-the-badge&logo=i18next&logoColor=white)
 ![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black)
+<br/>
+<sub>React · Vite · Tailwind CSS · Recharts · i18next · EJS</sub>
+<br/><br/>
 
 **Data**
 
-<img src="https://skillicons.dev/icons?i=mongodb" width="42" title="MongoDB" alt="MongoDB"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=sqlite" width="42" title="SQLite" alt="SQLite"/>
+<img src="https://skillicons.dev/icons?i=mongodb,sqlite&theme=dark" alt="Data"/>
+<br/>
+<sub>MongoDB · SQLite</sub>
+<br/><br/>
 
 **Desktop**
 
-<img src="https://skillicons.dev/icons?i=tauri" width="42" title="Tauri" alt="Tauri"/>&nbsp;
+<img src="https://skillicons.dev/icons?i=tauri&theme=dark" alt="Desktop"/>
+&nbsp;
 ![WebView2](https://img.shields.io/badge/WebView2-0078D4?style=for-the-badge&logo=microsoftedge&logoColor=white)
 ![Win32](https://img.shields.io/badge/Win32-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+<br/>
+<sub>Tauri · WebView2 · Win32</sub>
+<br/><br/>
 
 **Tooling**
 
-<img src="https://skillicons.dev/icons?i=git" width="42" title="Git" alt="Git"/>&nbsp;
-<img src="https://skillicons.dev/icons?i=githubactions" width="42" title="GitHub Actions" alt="GitHub Actions"/>&nbsp;
-<img src="https://techstack-generator.vercel.app/eslint-icon.svg" width="50" title="ESLint" alt="ESLint"/>&nbsp;
-<img src="https://techstack-generator.vercel.app/prettier-icon.svg" width="50" title="Prettier" alt="Prettier"/>&nbsp;
+<img src="https://skillicons.dev/icons?i=git,githubactions&theme=dark" alt="Tooling"/>
+&nbsp;
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
+<br/>
+<sub>Git · GitHub Actions · PM2 · ESLint · Prettier</sub>
 
 </div>
 
