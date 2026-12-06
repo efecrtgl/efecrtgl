@@ -18,78 +18,28 @@ I'm a self-directed developer who builds **backends, web interfaces, desktop pro
 
 ### 🛠️ Tech Stack
 
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td>
+<div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white&label=learning)
+```
+ Languages     ║  JavaScript · Rust · SQL · HTML · CSS · Lua · learning: C#
+ Backend       ║  Node.js · Express · Socket.IO · Zod · discord.js
+ Frontend      ║  React · Vite · Tailwind CSS · Recharts · i18next · EJS
+ Data          ║  MongoDB · SQLite
+ Desktop       ║  Tauri · WebView2 · Win32
+ Tooling       ║  Git · GitHub Actions · PM2 · ESLint · Prettier
+```
 
-</td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td>
+</div>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
+<div align="center">
 
-</td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td>
+  <img src="https://skillicons.dev/icons?i=js,rust,html,css,lua,cs&theme=dark" alt="languages" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,react,vite,tailwind,mongodb&theme=dark" alt="frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=sqlite,tauri,git,githubactions,discord&theme=dark" alt="tools" />
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logoColor=white)
-![i18next](https://img.shields.io/badge/i18next-26A69A?style=flat-square&logo=i18next&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black)
-
-</td>
-</tr>
-<tr>
-<td><b>Data</b></td>
-<td>
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Desktop</b></td>
-<td>
-
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
-![WebView2](https://img.shields.io/badge/WebView2-0078D4?style=flat-square&logo=microsoftedge&logoColor=white)
-![Win32](https://img.shields.io/badge/Win32-0078D6?style=flat-square&logo=windows&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Tooling</b></td>
-<td>
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
-![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
