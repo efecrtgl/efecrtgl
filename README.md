@@ -20,24 +20,51 @@ I'm a self-directed developer who builds **backends, web interfaces, desktop pro
 
 <div align="center">
 
-```
- Languages     ║  JavaScript · Rust · SQL · HTML · CSS · Lua · learning: C#
- Backend       ║  Node.js · Express · Socket.IO · Zod · discord.js
- Frontend      ║  React · Vite · Tailwind CSS · Recharts · i18next · EJS
- Data          ║  MongoDB · SQLite
- Desktop       ║  Tauri · WebView2 · Win32
- Tooling       ║  Git · GitHub Actions · PM2 · ESLint · Prettier
-```
+**Languages**
 
-</div>
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/js.webp" width="45" title="JavaScript"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/Rust.gif" width="45" title="Rust"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/html.webp" width="45" title="HTML"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/css.webp" width="45" title="CSS"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/sql.webp" width="45" title="SQL"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/lua.webp" width="45" title="Lua"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/csharp.webp" width="45" title="C# (learning)"/></a>
 
-<div align="center">
+**Backend**
 
-  <img src="https://skillicons.dev/icons?i=js,rust,html,css,lua,cs&theme=dark" alt="languages" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,vite,tailwind,mongodb&theme=dark" alt="frameworks" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=sqlite,tauri,git,githubactions,discord&theme=dark" alt="tools" />
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/nodejs.webp" width="45" title="Node.js"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/express.webp" width="45" title="Express"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/socketio.webp" width="45" title="Socket.IO"/></a>&nbsp;
+<a href="#"><img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" height="28" title="Zod"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/discord.webp" width="45" title="discord.js"/></a>
+
+**Frontend**
+
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/react.webp" width="45" title="React"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/vite.webp" width="45" title="Vite"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/tailwind.webp" width="45" title="Tailwind CSS"/></a>&nbsp;
+<a href="#"><img src="https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logoColor=white" height="28" title="Recharts"/></a>&nbsp;
+<a href="#"><img src="https://img.shields.io/badge/i18next-26A69A?style=for-the-badge&logo=i18next&logoColor=white" height="28" title="i18next"/></a>&nbsp;
+<a href="#"><img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black" height="28" title="EJS"/></a>
+
+**Data**
+
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/mongo.webp" width="45" title="MongoDB"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/sqlite.webp" width="45" title="SQLite"/></a>
+
+**Desktop**
+
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/tauri.webp" width="45" title="Tauri"/></a>&nbsp;
+<a href="#"><img src="https://img.shields.io/badge/WebView2-0078D4?style=for-the-badge&logo=microsoftedge&logoColor=white" height="28" title="WebView2"/></a>&nbsp;
+<a href="#"><img src="https://img.shields.io/badge/Win32-0078D6?style=for-the-badge&logo=windows&logoColor=white" height="28" title="Win32"/></a>
+
+**Tooling**
+
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/git.webp" width="45" title="Git"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/github.webp" width="45" title="GitHub Actions"/></a>&nbsp;
+<a href="#"><img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" height="28" title="PM2"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/eslint.webp" width="45" title="ESLint"/></a>&nbsp;
+<a href="#"><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/prettier.webp" width="45" title="Prettier"/></a>
 
 </div>
 
