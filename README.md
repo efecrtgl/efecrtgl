@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats (sample data): 1,240 commits, 38 PRs, 12 issues, 9 stars, 12 repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size (sample data): Rust 47%, JavaScript 37%, CSS 8%, HTML 5%, Lua 2%, Other 1%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 361 commits, 4 PRs, 1 issues, 11 stars, 12 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: JavaScript 50%, Rust 41%, Svelte 5%, CSS 4%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph (sample data): 1,022 contributions in the last year, current streak 2 days, longest streak 15 days (May 31, 2026 to Jun 14, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph: 879 contributions in the last year, current streak 3 days, longest streak 7 days (Nov 24, 2026 to Nov 30, 2026)"></picture>
 </p>
 
 <p align="center">
