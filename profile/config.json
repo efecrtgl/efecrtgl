@@ -1,0 +1,87 @@
+{
+  "username": "efecrtgl",
+  "name": "EFE",
+  "role": "Self-taught developer building desktop apps, backends and dev tools",
+  "location": "Istanbul, Turkey",
+
+  "photo": {
+    "file": "profile/photo.jpg",
+    "crop": { "left": 40, "top": 20, "width": 390, "height": 390 },
+    "backgroundThreshold": 0.66
+  },
+
+  "about": [
+    { "message": "feat: building Vinty Optimizer, a privacy-first Windows app", "date": "today" },
+    { "message": "learn: C# and lower-level Win32 APIs", "date": "this week" },
+    { "message": "ship: Ivily Desktop 1.1, pixel cats on your Windows desktop", "date": "last month" },
+    { "message": "init: first commit, self-taught from day one", "date": "2022" }
+  ],
+
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Socket.IO", "icon": "socketdotio" },
+    { "name": "Zod", "icon": "zod" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Tauri", "icon": "tauri" },
+    { "name": "discord.js", "icon": "discorddotjs" },
+    { "name": "Lua", "icon": "lua" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub Actions", "icon": "githubactions" }
+  ],
+
+  "projects": [
+    {
+      "name": "ivily-center-main",
+      "url": "https://github.com/efecrtgl/ivily-center-main",
+      "description": "Ivily Center: a Windows-first IDE with workspaces, editor, LSP, terminal, Git and debugging.",
+      "language": "JavaScript",
+      "tags": ["tauri", "ide", "rust"]
+    },
+    {
+      "name": "vinty-optimizer",
+      "url": "https://github.com/efecrtgl/vinty-optimizer",
+      "description": "A local, privacy-first Windows app that shows what fills your PC, backed by real measurements.",
+      "language": "Rust",
+      "tags": ["windows", "privacy", "desktop"]
+    },
+    {
+      "name": "Wakai-Desktop",
+      "url": "https://github.com/efecrtgl/Wakai-Desktop",
+      "description": "Ivily Desktop: light Windows 11 widgets that live on your wallpaper, plus roaming pixel cats.",
+      "language": "Rust",
+      "tags": ["tauri", "widgets", "windows"]
+    },
+    {
+      "name": "Personalitify",
+      "url": "https://github.com/efecrtgl/Personalitify",
+      "description": "One place for habits, tasks, goals, focus sessions, journaling and mood tracking.",
+      "language": "JavaScript",
+      "tags": ["react", "productivity", "fullstack"]
+    }
+  ],
+
+  "links": [
+    { "label": "GitHub", "sub": "@efecrtgl", "url": "https://github.com/efecrtgl", "icon": "github" },
+    { "label": "LinkedIn", "sub": "let's connect", "url": "https://www.linkedin.com/in/efe-%C3%A7%C3%B6rto%C4%9Flu-a10a56407/", "icon": "linkedin" },
+    { "label": "YouTube", "sub": "@efecrtgl", "url": "https://www.youtube.com/@efecrtgl", "icon": "youtube" },
+    { "label": "Website", "sub": "kaistudio.com.tr", "url": "https://kaistudio.com.tr", "icon": "globe" }
+  ],
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
